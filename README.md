@@ -5,7 +5,7 @@
 
 *THEORY*:
 
-### 🔹 Data Binning
+Data Binning
 Data binning is the process of **grouping continuous data into categories (bins)**. It helps in:
 - Simplifying large datasets  
 - Improving data analysis  
@@ -15,7 +15,7 @@ Example: Converting numerical values into categories like *Low*, *Medium*, and *
 
 ---
 
-###  Data Formatting
+Data Formatting
 Data formatting involves **modifying data types and structure** to make it consistent and usable.
 
 It includes:
