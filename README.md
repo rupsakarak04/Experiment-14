@@ -1,7 +1,6 @@
 **EXPERIMENT 14 : Data Binning and Data Formatting using Python**
 
-*AIM*: **To perform **data binning** and **data formatting** using Python libraries like **Pandas** and **NumPy**, and analyze structured datasets effectively.
-** 
+*AIM*: **To perform **data binning** and **data formatting** using Python libraries like **Pandas** and **NumPy**, and analyze structured datasets effectively** 
 
 *THEORY*:
 
